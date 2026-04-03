@@ -1,0 +1,5 @@
+{
+  "name": "Shanghai Card Game",
+  "description": "A multiplayer Rummy-style card game with 7 rounds of sets and runs.",
+  "requestFramePermissions": []
+}
